@@ -4,7 +4,7 @@ Amphora 9 is a maintenance release. Apart from the changes listed under Breaking
 
 ## Breaking
 
-- **Node 26.12.1 or newer.** `engines` is now `>=26.12.1` and CI runs on Node 26.12.1, the first 26.x with the October 2026 security fixes (Node 20 reached end of life in April 2026).
+- **Node 26.15.1 or newer.** `engines` is now `>=26.15.1` and CI runs on Node 26.15.1, the December 2026 security release (Node 20 reached end of life in April 2026).
 - **Smaller install.** Dependencies amphora never used were removed: `basic-auth`, `eventify`, `express-flash`, `express-session`, `js-yaml`, `template2env` and `vhost`, plus the `handlebars` peer dependency. If your site `require`s any of these, add them to your own `package.json` (nymag/sites already declares the ones it uses, and gets `handlebars` through `clayhandlebars`).
 - **Published files.** The package now ships only `index.js`, `lib/` (without tests), `README.md` and `LICENSE`. Deep requires of `amphora/lib/...` keep working.
 

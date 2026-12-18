@@ -24,8 +24,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      # .nvmrc is the one place the Node version is set (26.12.1: the first 26.x
-      # with the October 2026 security fixes), shared with local development
+      # .nvmrc is the one place the Node version is set (26.15.1: the December
+      # 2026 security release), shared with local development
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .nvmrc
