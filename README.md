@@ -33,7 +33,7 @@ It follows semver and is stable as of v1.0.0.
 
 ## Installation
 
-Amphora 9 requires Node 26.12.1 or newer (the first 26.x with the October 2026 security fixes). See [v9-changes.md](v9-changes.md) for what changed from 8.x.
+Amphora 9 requires Node 26.15.1 or newer (the December 2026 security release). See [v9-changes.md](v9-changes.md) for what changed from 8.x.
 
 ```text
 npm install --save amphora
